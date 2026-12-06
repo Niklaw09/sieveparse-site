@@ -208,8 +208,9 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
       <p>Sieve &amp; Parse LLC is a small software company in Pennsylvania, started in 2026 by Nick Lawlor. The name says what the apps do: sieve out what doesn't matter, and parse what's left into steps you can check off.</p>
       <p>Nick also runs High Point Perspective, which works with real estate agents, teams and brokerages across Northeast Pennsylvania. QuickList is built for those same agents.</p>
       <div class="facts">
-        <div><b>2026</b><span>Founded</span></div>
-        <div><b>Pennsylvania</b><span>Home state</span></div>
+        <div><b>Sieve &amp; Parse LLC</b><span>Legal name</span></div>
+        <div><b>2026</b><span>Organized in Pennsylvania</span></div>
+        <div><b>Clarks Summit, PA</b><span>Location</span></div>
         <div><b>QuickList</b><span>First app</span></div>
       </div>
     </div>
@@ -227,7 +228,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
   <div class="wrap">
     <h2>Contact</h2>
     <div>
-      <a class="mail" href="mailto:hello@sieveparse.com">hello@sieveparse.com</a><br>
+      <a class="mail" href="mailto:humanhelp@sieveparse.com">humanhelp@sieveparse.com</a><br>
       <button class="copy" type="button" id="copyMail">Copy email address</button>
       <p>Questions about QuickList, partnerships, or brokerage access. For help inside the app, use Feedback in QuickList.</p>
     </div>
@@ -317,7 +318,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
   document.addEventListener("keydown",e=>{ if(!box.classList.contains("on")) return; if(e.key==="Escape") close(); if(e.key==="ArrowLeft") show(cur-1); if(e.key==="ArrowRight") show(cur+1); });
   document.getElementById("yr").textContent=String(new Date().getFullYear());
   const cb=document.getElementById("copyMail");
-  cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("hello@sieveparse.com");cb.textContent="Copied";}catch(e){cb.textContent="hello@sieveparse.com";}setTimeout(()=>{cb.textContent="Copy email address";},2200);});
+  cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("humanhelp@sieveparse.com");cb.textContent="Copied";}catch(e){cb.textContent="humanhelp@sieveparse.com";}setTimeout(()=>{cb.textContent="Copy email address";},2200);});
 }
 </script>
 </body>
