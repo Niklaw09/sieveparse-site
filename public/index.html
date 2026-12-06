@@ -42,7 +42,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
     <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="3"/><path d="M7 12h18M5.5 17h21M7 22h18M12 4.5v23M16 2v28M20 4.5v23" stroke="currentColor" stroke-width="1.4"/><rect x="18" y="19" width="12" height="12" rx="2" fill="#ffe600" stroke="#111" stroke-width="1.5"/><path d="M21 25l2.2 2.2L27 23" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     Sieve &amp; Parse
   </a>
-  <nav aria-label="Main"><ul><li><a href="#apps">Apps</a></li><li><a href="#walkthrough">See it</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="privacy.html">Privacy</a></li></ul></nav>
+  <nav aria-label="Main"><ul><li><a href="#apps">Apps</a></li><li><a href="#how">How it works</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a href="privacy.html">Privacy</a></li></ul></nav>
 </header>
 
 <style>
@@ -80,6 +80,23 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
       </g>
     </svg>
   </div>
+</section>
+
+<style>
+.how{padding-top:clamp(28px,4vw,48px)}
+.how ol{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1240px}
+@media(max-width:760px){.how ol{grid-template-columns:minmax(0,1fr)}}
+.how li{border:1.5px solid var(--line);border-radius:8px;padding:18px 20px;background:var(--bg)}
+.how li b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:6px;background:var(--yel);color:var(--yink);font-weight:800;margin-bottom:8px}
+.how h3{font-size:20px;margin:0 0 6px}
+.how p{margin:0;color:var(--mut);font-size:16px}
+</style>
+<section class="band how" id="how" aria-label="How it works">
+  <ol>
+    <li><b>1</b><h3>Toss it in</h3><p>Walk the property and tap in what you see. No forms to fight with.</p></li>
+    <li><b>2</b><h3>We sort it</h3><p>Everything is checked and put in the order your MLS asks for it, with anything missing flagged.</p></li>
+    <li><b>3</b><h3>A clear list out</h3><p>Get a clean entry sheet that you, an assistant or an AI agent can follow start to finish.</p></li>
+  </ol>
 </section>
 
 <style>
@@ -138,11 +155,11 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
         </div>
         <figure class="relay">
           <div class="pair">
-            <div class="ph"><img src="kitchen.jpg" width="585" height="1266" alt="The app's kitchen screen for 123 Sample Street: Hardwood floor, 12 ft 6 in by 11 ft, Granite counters, Gas range, and Refrigerator, Dishwasher, Island and Pantry checked"></div>
+            <div class="ph"><img src="home.jpg" width="390" height="789" alt="QuickList's home screen at the property for a sample listing, 123 Sample Street"></div>
             <span class="arr" aria-hidden="true"><svg viewBox="-18 -18 36 36"><circle r="16" fill="#ffe600" stroke="#111" stroke-width="1.8"/><path d="M-7 0h12M1 -6l6 6-6 6" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             <div class="pg"><img src="sheet.jpg" width="1700" height="1470" alt="The finished PDF's All rooms page: Kitchen on the main level, 12.50 by 11.00, Hardwood, with every room listed floor by floor"></div>
           </div>
-          <figcaption>A sample listing, 123 Sample Street: the kitchen screen in the app, and the All rooms page of the finished PDF.</figcaption>
+          <figcaption>A sample listing, 123 Sample Street: the app's home screen at the property, and one page of the finished PDF.</figcaption>
         </figure>
       </article>
       <p class="next">More apps for lists and checklists are on the way. QuickList is the first.</p>
@@ -150,46 +167,6 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
   </div>
 </section>
 
-<style>
-.whole{background:var(--con)}
-.whole h2{font-size:clamp(30px,3.6vw,40px)}
-.whole .lead{margin:10px 0 0;max-width:62ch}
-.whole h3{font-size:22px;margin:clamp(24px,3vw,36px) 0 12px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.arrows{display:flex;gap:8px}
-.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 18px "Hanken Grotesk",system-ui,sans-serif;cursor:pointer}
-.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin}
-.shot{flex:none;scroll-snap-align:start;border:0;padding:0;background:none;color:var(--ink);text-align:left;cursor:zoom-in;font:inherit}
-.shot img{display:block;width:100%;height:auto}
-.shot.phone{width:min(62vw,220px)}
-.shot.phone img{border:6px solid #111;border-radius:22px;background:#111}
-.shot.page{width:min(70vw,300px)}
-.shot.page img{border:1px solid #BFC5C9;box-shadow:5px 6px 0 rgba(0,0,0,.12);background:#fff}
-.cap{display:block;margin-top:10px}
-.cap b{display:block;font-size:16px}
-.cap small{display:block;font-size:14px;color:var(--mut);line-height:1.4}
-.box{position:fixed;inset:0;background:rgba(10,10,9,.88);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:16px;z-index:9}
-.box.on{display:flex}
-.box img{max-width:min(94vw,900px);max-height:82vh;width:auto;height:auto;background:#fff;border-radius:6px}
-.box p{color:#fff;margin:0;font-weight:700}
-.box .row{display:flex;gap:10px}
-.box button{min-height:44px;padding:0 18px;border-radius:6px;border:1.5px solid #fff;background:transparent;color:#fff;font:600 15px "Hanken Grotesk",system-ui,sans-serif;cursor:pointer}
-.box button.x{background:#ffe600;color:#111;border-color:#ffe600}
-</style>
-<section class="band whole" id="walkthrough">
-  <div class="wrap">
-    <h2>See the whole thing</h2>
-    <p class="lead">One sample listing, 123 Sample Street, from the walk to the finished PDF. Swipe through, and tap any screen or page to see it larger.</p>
-    <h3>In the app <span class="arrows"><button type="button" data-go="appStrip" data-d="-1" aria-label="Previous screens">‹</button><button type="button" data-go="appStrip" data-d="1" aria-label="Next screens">›</button></span></h3>
-    <div class="strip" id="appStrip"><button type="button" class="shot phone" data-src="whole/1hub.jpg" data-cap="At the property"><img src="whole/1hub.jpg" alt="App screen: At the property" loading="lazy"><span class="cap"><b>At the property</b><small>Counts, home type and every part of the house in one place</small></span></button><button type="button" class="shot phone" data-src="whole/2house.jpg" data-cap="The house"><img src="whole/2house.jpg" alt="App screen: The house" loading="lazy"><span class="cap"><b>The house</b><small>Garage, driveway and the road</small></span></button><button type="button" class="shot phone" data-src="whole/3outside.jpg" data-cap="Outside"><img src="whole/3outside.jpg" alt="App screen: Outside" loading="lazy"><span class="cap"><b>Outside</b><small>Siding, foundation and porch</small></span></button><button type="button" class="shot phone" data-src="whole/4kitchen.jpg" data-cap="Kitchen"><img src="whole/4kitchen.jpg" alt="App screen: Kitchen" loading="lazy"><span class="cap"><b>Kitchen</b><small>Counters, range and what stays</small></span></button><button type="button" class="shot phone" data-src="whole/5bedrooms.jpg" data-cap="Bedrooms"><img src="whole/5bedrooms.jpg" alt="App screen: Bedrooms" loading="lazy"><span class="cap"><b>Bedrooms</b><small>Level, floor, size and closet for each</small></span></button><button type="button" class="shot phone" data-src="whole/6systems.jpg" data-cap="Basement & systems"><img src="whole/6systems.jpg" alt="App screen: Basement & systems" loading="lazy"><span class="cap"><b>Basement & systems</b><small>Basement, water and sewer, heat</small></span></button><button type="button" class="shot phone" data-src="whole/7leave.jpg" data-cap="Before you leave"><img src="whole/7leave.jpg" alt="App screen: Before you leave" loading="lazy"><span class="cap"><b>Before you leave</b><small>Check all, and where the lockbox is</small></span></button><button type="button" class="shot phone" data-src="whole/8review.jpg" data-cap="Review & approve"><img src="whole/8review.jpg" alt="App screen: Review & approve" loading="lazy"><span class="cap"><b>Review & approve</b><small>Everything in MLS order, what's missing in red</small></span></button></div>
-    <h3>The finished PDF · 14 pages <span class="arrows"><button type="button" data-go="pdfStrip" data-d="-1" aria-label="Previous pages">‹</button><button type="button" data-go="pdfStrip" data-d="1" aria-label="Next pages">›</button></span></h3>
-    <div class="strip" id="pdfStrip"><button type="button" class="shot page" data-src="whole/page01.jpg" data-cap="Page 1"><img src="whole/page01.jpg" alt="Finished PDF, page 1 of 14" loading="lazy"><span class="cap"><b>Page 1</b><small>Address, contract and location</small></span></button><button type="button" class="shot page" data-src="whole/page02.jpg" data-cap="Page 2"><img src="whole/page02.jpg" alt="Finished PDF, page 2 of 14" loading="lazy"><span class="cap"><b>Page 2</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page03.jpg" data-cap="Page 3"><img src="whole/page03.jpg" alt="Finished PDF, page 3 of 14" loading="lazy"><span class="cap"><b>Page 3</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page04.jpg" data-cap="Page 4"><img src="whole/page04.jpg" alt="Finished PDF, page 4 of 14" loading="lazy"><span class="cap"><b>Page 4</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page05.jpg" data-cap="Page 5"><img src="whole/page05.jpg" alt="Finished PDF, page 5 of 14" loading="lazy"><span class="cap"><b>Page 5</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page06.jpg" data-cap="Page 6"><img src="whole/page06.jpg" alt="Finished PDF, page 6 of 14" loading="lazy"><span class="cap"><b>Page 6</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page07.jpg" data-cap="Page 7"><img src="whole/page07.jpg" alt="Finished PDF, page 7 of 14" loading="lazy"><span class="cap"><b>Page 7</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page08.jpg" data-cap="Page 8"><img src="whole/page08.jpg" alt="Finished PDF, page 8 of 14" loading="lazy"><span class="cap"><b>Page 8</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page09.jpg" data-cap="Page 9"><img src="whole/page09.jpg" alt="Finished PDF, page 9 of 14" loading="lazy"><span class="cap"><b>Page 9</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page10.jpg" data-cap="Page 10"><img src="whole/page10.jpg" alt="Finished PDF, page 10 of 14" loading="lazy"><span class="cap"><b>Page 10</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page11.jpg" data-cap="Page 11"><img src="whole/page11.jpg" alt="Finished PDF, page 11 of 14" loading="lazy"><span class="cap"><b>Page 11</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page12.jpg" data-cap="Page 12"><img src="whole/page12.jpg" alt="Finished PDF, page 12 of 14" loading="lazy"><span class="cap"><b>Page 12</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page13.jpg" data-cap="Page 13"><img src="whole/page13.jpg" alt="Finished PDF, page 13 of 14" loading="lazy"><span class="cap"><b>Page 13</b><small>Every MLS list, picks highlighted</small></span></button><button type="button" class="shot page" data-src="whole/page14.jpg" data-cap="Page 14"><img src="whole/page14.jpg" alt="Finished PDF, page 14 of 14" loading="lazy"><span class="cap"><b>Page 14</b><small>All rooms, floor by floor</small></span></button></div>
-  </div>
-</section>
-<div class="box" id="box" role="dialog" aria-modal="true" aria-label="Larger view">
-  <img id="boxImg" alt="">
-  <p id="boxCap"></p>
-  <div class="row"><button type="button" id="boxPrev">‹ Back</button><button type="button" class="x" id="boxClose">Close</button><button type="button" id="boxNext">Next ›</button></div>
-</div>
 
 <style>
 .about{background:var(--ink);color:var(--bg)}
@@ -230,7 +207,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
     <div>
       <a class="mail" href="mailto:humanhelp@sieveparse.com">humanhelp@sieveparse.com</a><br>
       <button class="copy" type="button" id="copyMail">Copy email address</button>
-      <p>Questions about QuickList, partnerships, or brokerage access. For help inside the app, use Feedback in QuickList.</p>
+      <p>Want a full walkthrough of QuickList, or have a question about partnerships or brokerage access? Email us. For help inside the app, use Feedback in QuickList.</p>
     </div>
   </div>
 </section>
@@ -304,18 +281,6 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wr
   if(still){ paint(DONE+.1); BITS.forEach((b,i)=>{ const g=el("bt"+i); g.setAttribute("opacity","1"); g.setAttribute("transform",`translate(${b.x.toFixed(1)} ${b.y.toFixed(1)}) rotate(${b.a.toFixed(1)})`); }); }
   else{ let t0=null; const loop=ts=>{ if(t0==null) t0=ts; paint(((ts-t0)/1000)%CYCLE); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
 
-  // filmstrips and the larger view
-  for(const b of document.querySelectorAll("[data-go]")) b.addEventListener("click",()=>{ const st=document.getElementById(b.dataset.go); st.scrollBy({left:(+b.dataset.d)*st.clientWidth*.8,behavior:"smooth"}); });
-  const shots=[...document.querySelectorAll(".shot")], box=document.getElementById("box"), bi=document.getElementById("boxImg"), bc=document.getElementById("boxCap");
-  let cur=-1, group=[];
-  const show=i=>{ cur=(i+group.length)%group.length; const s=group[cur]; bi.src=s.dataset.src; bi.alt=s.querySelector("img").alt; bc.textContent=s.dataset.cap; };
-  shots.forEach(s=>s.addEventListener("click",()=>{ group=[...s.parentElement.children]; show(group.indexOf(s)); box.classList.add("on"); document.getElementById("boxClose").focus(); }));
-  const close=()=>{ box.classList.remove("on"); if(group[cur]) group[cur].focus(); };
-  document.getElementById("boxClose").addEventListener("click",close);
-  document.getElementById("boxPrev").addEventListener("click",()=>show(cur-1));
-  document.getElementById("boxNext").addEventListener("click",()=>show(cur+1));
-  box.addEventListener("click",e=>{ if(e.target===box) close(); });
-  document.addEventListener("keydown",e=>{ if(!box.classList.contains("on")) return; if(e.key==="Escape") close(); if(e.key==="ArrowLeft") show(cur-1); if(e.key==="ArrowRight") show(cur+1); });
   document.getElementById("yr").textContent=String(new Date().getFullYear());
   const cb=document.getElementById("copyMail");
   cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("humanhelp@sieveparse.com");cb.textContent="Copied";}catch(e){cb.textContent="humanhelp@sieveparse.com";}setTimeout(()=>{cb.textContent="Copy email address";},2200);});
